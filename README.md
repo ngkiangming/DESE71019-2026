@@ -1,0 +1,1 @@
+The report and Wolfram Mathematica notebook were prepared by Kiang Ming Ng (06090233) as part of the 2026 Modelling and Simulation coursework submission.
